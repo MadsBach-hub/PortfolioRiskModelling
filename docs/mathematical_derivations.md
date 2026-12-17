@@ -28,7 +28,7 @@ is defined as the generalized quantile
 
 $$
 \mathrm{VaR}_{\alpha}(L)
-= \inf \{x \in \mathbb{R} : F_L(x) \geq \alpha\},
+= \inf\left\{x \in \mathbb{R} : F_L(x) \geq \alpha\right\},
 $$
 
 where $F_L$ denotes the cumulative distribution function

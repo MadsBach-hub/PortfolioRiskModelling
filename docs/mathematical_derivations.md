@@ -285,8 +285,7 @@ the first absolute moment is finite.
 The probability density function of $T_{\nu}$ is
 
 $$
-f_{\nu}(t)
-=
+f_{\nu}(t)=
 c_{\nu}
 \left(1+\frac{t^2}{\nu}\right)^{-(\nu+1)/2},
 $$
@@ -294,8 +293,7 @@ $$
 where
 
 $$
-c_{\nu}
-=
+c_{\nu}=
 \frac{\Gamma((\nu+1)/2)}
 {\sqrt{\nu\pi}\,\Gamma(\nu/2)}.
 $$
@@ -329,8 +327,7 @@ $$
 Using the conditional expectation representation,
 
 $$
-\mathrm{ES}_{\alpha}(L)
-=
+\mathrm{ES}_{\alpha}(L)=
 -V_0\mu +
 \frac{V_0s}{1-\alpha}
 \int_{q_{\alpha}}^{\infty} t f_{\nu}(t)\,dt.
@@ -340,8 +337,7 @@ To evaluate the integral, observe that
 
 $$
 \frac{d}{dt}
-\left(1+\frac{t^2}{\nu}\right)^{-(\nu-1)/2}
-=
+\left(1+\frac{t^2}{\nu}\right)^{-(\nu-1)/2}=
 -\frac{\nu-1}{\nu}
 t\left(1+\frac{t^2}{\nu}\right)^{-(\nu+1)/2}.
 $$
@@ -365,8 +361,7 @@ Expected Shortfall gives
 
 $$
 \boxed{
-\mathrm{ES}_{\alpha}(L)
-=
+\mathrm{ES}_{\alpha}(L)=
 -V_0\mu +
 V_0s
 \frac{(\nu+q_{\alpha}^2)f_{\nu}(q_{\alpha})}
@@ -489,8 +484,7 @@ $$
 we obtain
 
 $$
-\mathbb{P}(Y_{i:n}\leq y)
-=
+\mathbb{P}(Y_{i:n}\leq y)=
 \sum_{k=i}^{n}
 \binom{n}{k}y^k(1-y)^{n-k}.
 $$
@@ -498,8 +492,7 @@ $$
 Differentiating with respect to $y$ gives the density
 
 $$
-f_{Y_{i:n}}(y)
-=
+f_{Y_{i:n}}(y)=
 \frac{n!}{(i-1)!(n-i)!}
 y^{i-1}(1-y)^{n-i}.
 $$
@@ -518,16 +511,14 @@ Using the standard moment formulas for the beta
 distribution,
 
 $$
-\mathbb{E}[Y_{i:n}]
-=
+\mathbb{E}[Y_{i:n}]=
 \frac{i}{n+1}
 $$
 
 and
 
 $$
-\mathrm{Var}(Y_{i:n})
-=
+\mathrm{Var}(Y_{i:n})=
 \frac{i(n+1-i)}{(n+1)^2(n+2)}.
 $$
 
@@ -614,8 +605,7 @@ $$
 Standardizing the binomial random variable gives
 
 $$
-\mathbb{P}(B_n\geq i)
-=
+\mathbb{P}(B_n\geq i)=
 \mathbb{P}\left(
 \frac{B_n-ny_n}{\sqrt{ny_n(1-y_n)}}
 \geq
@@ -744,8 +734,7 @@ establish that
 
 $$
 \lim_{n\to\infty}
-n\mathrm{Var}(X_{i:n})
-=
+n\mathrm{Var}(X_{i:n})=
 \frac{p(1-p)}{f(x_p)^2}.
 $$
 
@@ -785,8 +774,7 @@ Then
 $$
 \boxed{
 \lim_{n\to\infty}
-n\mathrm{Var}(X_{i:n})
-=
+n\mathrm{Var}(X_{i:n})=
 \frac{p(1-p)}{f(x_p)^2}.
 }
 $$
@@ -796,8 +784,7 @@ In fact, we establish the stronger second-moment result
 $$
 \boxed{
 \lim_{n\to\infty}
-n\mathbb{E}[(X_{i:n}-x_p)^2]
-=
+n\mathbb{E}[(X_{i:n}-x_p)^2]=
 \frac{p(1-p)}{f(x_p)^2}.
 }
 $$
@@ -821,8 +808,7 @@ $$
 Define the random remainder
 
 $$
-R_{i:n}
-=
+R_{i:n}=
 G(Y_{i:n})-G(p)-G'(p)(Y_{i:n}-p).
 $$
 
@@ -830,8 +816,7 @@ Using the representation of general order statistics
 through uniform order statistics, we obtain
 
 $$
-X_{i:n}-x_p
-=
+X_{i:n}-x_p=
 G'(p)(Y_{i:n}-p)+R_{i:n}.
 $$
 
@@ -971,8 +956,7 @@ First, consider the lower tail. By the binomial
 representation,
 
 $$
-\mathbb{P}(Y_{i:n}\leq p-\delta)
-=
+\mathbb{P}(Y_{i:n}\leq p-\delta)=
 \mathbb{P}(B_n^-\geq i),
 $$
 
@@ -1018,8 +1002,7 @@ For the upper tail, continuity of the uniform
 distribution gives
 
 $$
-\mathbb{P}(Y_{i:n}\geq p+\delta)
-=
+\mathbb{P}(Y_{i:n}\geq p+\delta)=
 \mathbb{P}(B_n^+\leq i-1),
 $$
 
@@ -1190,8 +1173,7 @@ $$
 Recall the decomposition
 
 $$
-X_{i:n}-x_p
-=
+X_{i:n}-x_p=
 G'(p)(Y_{i:n}-p)+R_{i:n}.
 $$
 
@@ -1238,8 +1220,7 @@ Consequently,
 
 $$
 \lim_{n\to\infty}
-n\mathbb{E}[(X_{i:n}-x_p)^2]
-=
+n\mathbb{E}[(X_{i:n}-x_p)^2]=
 G'(p)^2p(1-p).
 $$
 
@@ -1248,8 +1229,7 @@ It remains to control the bias of the order statistic.
 Taking expectations in the linearization gives
 
 $$
-\mathbb{E}[X_{i:n}]-x_p
-=
+\mathbb{E}[X_{i:n}]-x_p=
 G'(p)(\mathbb{E}[Y_{i:n}]-p)
 +\mathbb{E}[R_{i:n}].
 $$
@@ -1295,8 +1275,7 @@ We conclude that
 
 $$
 \lim_{n\to\infty}
-n\mathrm{Var}(X_{i:n})
-=
+n\mathrm{Var}(X_{i:n})=
 G'(p)^2p(1-p).
 $$
 
@@ -1311,8 +1290,7 @@ establishes the desired result:
 $$
 \boxed{
 \lim_{n\to\infty}
-n\mathrm{Var}(X_{i:n})
-=
+n\mathrm{Var}(X_{i:n})=
 \frac{p(1-p)}{f(x_p)^2}.
 }
 $$

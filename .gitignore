@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python-generated files
+__pycache__/
+*.pyc
+
+# PyCharm configuration
+.idea/
+
+# Archived experiments
+archive/
+
+# Operating system files
+.DS_Store
+Thumbs.db

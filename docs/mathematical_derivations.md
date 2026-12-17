@@ -27,7 +27,7 @@ For a confidence level $\alpha \in (0,1)$, Value at Risk
 is defined as the generalized quantile
 
 $$
-\operatorname{VaR}_{\alpha}(L)
+\mathrm{VaR}_{\alpha}(L)
 = \inf \{x \in \mathbb{R} : F_L(x) \geq \alpha\},
 $$
 
@@ -37,7 +37,7 @@ of $L$.
 If $F_L$ is continuous and strictly increasing, then
 
 $$
-\operatorname{VaR}_{\alpha}(L)
+\mathrm{VaR}_{\alpha}(L)
 = F_L^{-1}(\alpha).
 $$
 
@@ -47,20 +47,20 @@ For an integrable loss variable, Expected Shortfall is
 defined by
 
 $$
-\operatorname{ES}_{\alpha}(L)
+\mathrm{ES}_{\alpha}(L)
 = \frac{1}{1-\alpha}
 \int_{\alpha}^{1}
-\operatorname{VaR}_{u}(L)\,du.
+\mathrm{VaR}_{u}(L)\,du.
 $$
 
 For a continuous loss distribution, this admits the
 conditional expectation representation
 
 $$
-\operatorname{ES}_{\alpha}(L)
+\mathrm{ES}_{\alpha}(L)
 = \mathbb{E}
 \left[L \mid L \geq
-\operatorname{VaR}_{\alpha}(L)\right].
+\mathrm{VaR}_{\alpha}(L)\right].
 $$
 
 While VaR describes a threshold for extreme losses,
@@ -115,7 +115,7 @@ Furthermore,
 
 $$
 \begin{aligned}
-\operatorname{Var}(R_p)
+\mathrm{Var}(R_p)
 &= \mathbb{E}\left[
 \left(\mathbf{w}^{\mathsf T}
 (\mathbf{R}-\mu)\right)^2
@@ -213,7 +213,7 @@ distributions,
 
 $$
 \boxed{
-\operatorname{VaR}_{\alpha}(L)
+\mathrm{VaR}_{\alpha}(L)
 = -V_0\mu + V_0\sigma z_{\alpha}.
 }
 $$
@@ -232,7 +232,7 @@ Consequently,
 
 $$
 \begin{aligned}
-\operatorname{ES}_{\alpha}(L)
+\mathrm{ES}_{\alpha}(L)
 &= -V_0\mu +
 V_0\sigma\mathbb{E}[Z \mid Z \geq z_{\alpha}] \\
 &= -V_0\mu +
@@ -261,7 +261,7 @@ Therefore,
 
 $$
 \boxed{
-\operatorname{ES}_{\alpha}(L)
+\mathrm{ES}_{\alpha}(L)
 = -V_0\mu +
 V_0\sigma\frac{\phi(z_{\alpha})}{1-\alpha}.
 }
@@ -319,7 +319,7 @@ It follows that
 
 $$
 \boxed{
-\operatorname{VaR}_{\alpha}(L)
+\mathrm{VaR}_{\alpha}(L)
 = -V_0\mu + V_0s q_{\alpha}.
 }
 $$
@@ -329,7 +329,7 @@ $$
 Using the conditional expectation representation,
 
 $$
-\operatorname{ES}_{\alpha}(L)
+\mathrm{ES}_{\alpha}(L)
 =
 -V_0\mu +
 \frac{V_0s}{1-\alpha}
@@ -365,7 +365,7 @@ Expected Shortfall gives
 
 $$
 \boxed{
-\operatorname{ES}_{\alpha}(L)
+\mathrm{ES}_{\alpha}(L)
 =
 -V_0\mu +
 V_0s
@@ -380,14 +380,14 @@ For $\nu>2$, the variance of a standard Student's t
 random variable is
 
 $$
-\operatorname{Var}(T_{\nu})
+\mathrm{Var}(T_{\nu})
 = \frac{\nu}{\nu-2}.
 $$
 
 Hence,
 
 $$
-\operatorname{Var}(R)
+\mathrm{Var}(R)
 = s^2\frac{\nu}{\nu-2}.
 $$
 
@@ -405,7 +405,7 @@ This normalization ensures that
 $$
 \mathbb{E}[R]=\mu,
 \qquad
-\operatorname{Var}(R)=\sigma^2.
+\mathrm{Var}(R)=\sigma^2.
 $$
 
 It therefore allows the normal and Student's t
@@ -453,7 +453,7 @@ By the probability integral transformation,
 $$
 Y_1,\ldots,Y_n
 \overset{\mathrm{iid}}{\sim}
-\operatorname{Uniform}(0,1).
+\mathrm{Uniform}(0,1).
 $$
 
 Since $F$ is strictly increasing, it preserves the
@@ -483,7 +483,7 @@ Since
 
 $$
 \sum_{j=1}^{n}\mathbf{1}_{\{Y_j\leq y\}}
-\sim \operatorname{Binomial}(n,y),
+\sim \mathrm{Binomial}(n,y),
 $$
 
 we obtain
@@ -508,7 +508,7 @@ Recognizing this as a beta density yields
 
 $$
 \boxed{
-Y_{i:n}\sim\operatorname{Beta}(i,n+1-i).
+Y_{i:n}\sim\mathrm{Beta}(i,n+1-i).
 }
 $$
 
@@ -526,7 +526,7 @@ $$
 and
 
 $$
-\operatorname{Var}(Y_{i:n})
+\mathrm{Var}(Y_{i:n})
 =
 \frac{i(n+1-i)}{(n+1)^2(n+2)}.
 $$
@@ -548,7 +548,7 @@ and
 $$
 \boxed{
 \lim_{n\to\infty}
-n\operatorname{Var}(Y_{i:n})
+n\mathrm{Var}(Y_{i:n})
 =p(1-p).
 }
 $$
@@ -559,7 +559,7 @@ $$
 \begin{aligned}
 n\mathbb{E}[(Y_{i:n}-p)^2]
 &=
-n\operatorname{Var}(Y_{i:n}) \\
+n\mathrm{Var}(Y_{i:n}) \\
 &\quad+
 n(\mathbb{E}[Y_{i:n}]-p)^2.
 \end{aligned}
@@ -608,7 +608,7 @@ $$
 where
 
 $$
-B_n\sim\operatorname{Binomial}(n,y_n).
+B_n\sim\mathrm{Binomial}(n,y_n).
 $$
 
 Standardizing the binomial random variable gives
@@ -744,7 +744,7 @@ establish that
 
 $$
 \lim_{n\to\infty}
-n\operatorname{Var}(X_{i:n})
+n\mathrm{Var}(X_{i:n})
 =
 \frac{p(1-p)}{f(x_p)^2}.
 $$
@@ -785,7 +785,7 @@ Then
 $$
 \boxed{
 \lim_{n\to\infty}
-n\operatorname{Var}(X_{i:n})
+n\mathrm{Var}(X_{i:n})
 =
 \frac{p(1-p)}{f(x_p)^2}.
 }
@@ -853,7 +853,7 @@ to general order statistics.
 Recall that
 
 $$
-Y_{i:n}\sim\operatorname{Beta}(i,n+1-i).
+Y_{i:n}\sim\mathrm{Beta}(i,n+1-i).
 $$
 
 For any fixed positive integer $m$, and sufficiently
@@ -979,7 +979,7 @@ $$
 where
 
 $$
-B_n^-\sim\operatorname{Binomial}(n,p-\delta).
+B_n^-\sim\mathrm{Binomial}(n,p-\delta).
 $$
 
 Since $i/n\to p$, for sufficiently large $n$,
@@ -1026,7 +1026,7 @@ $$
 where
 
 $$
-B_n^+\sim\operatorname{Binomial}(n,p+\delta).
+B_n^+\sim\mathrm{Binomial}(n,p+\delta).
 $$
 
 For sufficiently large $n$,
@@ -1283,7 +1283,7 @@ Using the bias-variance decomposition,
 
 $$
 \begin{aligned}
-n\operatorname{Var}(X_{i:n})
+n\mathrm{Var}(X_{i:n})
 &=
 n\mathbb{E}[(X_{i:n}-x_p)^2] \\
 &\quad-
@@ -1295,7 +1295,7 @@ We conclude that
 
 $$
 \lim_{n\to\infty}
-n\operatorname{Var}(X_{i:n})
+n\mathrm{Var}(X_{i:n})
 =
 G'(p)^2p(1-p).
 $$
@@ -1311,7 +1311,7 @@ establishes the desired result:
 $$
 \boxed{
 \lim_{n\to\infty}
-n\operatorname{Var}(X_{i:n})
+n\mathrm{Var}(X_{i:n})
 =
 \frac{p(1-p)}{f(x_p)^2}.
 }
@@ -1421,7 +1421,7 @@ order statistic of $N$ independent loss observations,
 the asymptotic variance theorem yields
 
 $$
-\operatorname{Var}(\widehat{\operatorname{VaR}}_{\alpha})
+\mathrm{Var}(\widehat{\mathrm{VaR}}_{\alpha})
 \sim
 \frac{\alpha(1-\alpha)}
 {N f_L(v_{\alpha})^2}.
@@ -1431,7 +1431,7 @@ The corresponding asymptotic standard deviation is
 
 $$
 \boxed{
-\operatorname{SD}(\widehat{\operatorname{VaR}}_{\alpha})
+\mathrm{SD}(\widehat{\mathrm{VaR}}_{\alpha})
 \sim
 \frac{\sqrt{\alpha(1-\alpha)}}
 {\sqrt{N}f_L(v_{\alpha})}.
